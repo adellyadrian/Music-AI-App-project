@@ -1,0 +1,134 @@
+body {
+  margin: 0;
+  background: radial-gradient(
+    circle at center,
+    #1a2a23,
+    #0b0f0e 70%
+  );
+  color: white;
+  font-family: Arial;
+}
+
+
+.wrapper {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  justify-content: center;
+  text-align: center;
+  transition: all 1s ease;
+  color: white;
+}
+
+
+.wrapper.move,
+.wrapper.done {
+  justify-content: flex-start;
+  padding-top: 80px;
+  transition: all 0.8s ease;
+}
+
+.content {
+    position: relative
+}
+
+
+.subtitle span,
+.desc span {
+  color: white;
+  opacity: 0;
+  display: inline-block;
+  margin-right: 6px;
+  transform: translateY(10px);
+  animation: smoothIn 0.6s forwards;
+}
+
+
+.desc {
+  margin-top: 20px;
+  max-width: 500px;
+  font-size: 16px;
+}
+
+
+@keyframes smoothIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.auth-wrapper {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+
+}
+
+h1{
+    color: white;
+}
+
+.menu {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.menu button {
+  width: 270px;
+  padding: 30px;
+  font-size: 23px;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.buttons {
+  opacity: 0;
+  transform: translateY(20px);
+  pointer-events: none;
+  transition: all 0.6s ease;
+  flex-direction: column;
+  gap: 20px;
+  display: flex; 
+}
+
+.buttons.show {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+  margin: 0; 
+  margin-top: 70px;
+}
+
+.buttons button {
+  width: 270px;
+  padding: 30px;
+  font-size: 23px;
+  font-weight: bold;
+  border-radius: 10px;
+  border: none;
+  background: #1a2a23;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.buttons button:hover {
+  transform: scale(1.05);
+}
+
+.form-control {
+    padding: 10px;
+    width: 200px;
+    font-size: 16px;
+}
